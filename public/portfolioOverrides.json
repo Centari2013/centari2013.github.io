@@ -32,33 +32,6 @@
     },
     {
       "op": "update",
-      "path": "/Users/Zaria Burton/Pictures/Zaria/hiiii.jpeg",
-      "changes": {
-        "content": "https://centari2013.github.io/portfolio-pictures/photo-01.webp",
-        "contentMode": "url",
-        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-01.webp"
-      }
-    },
-    {
-      "op": "update",
-      "path": "/Users/Zaria Burton/Pictures/Zaria/mel medarda.jpeg",
-      "changes": {
-        "content": "https://centari2013.github.io/portfolio-pictures/photo-02.webp",
-        "contentMode": "url",
-        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-02.webp"
-      }
-    },
-    {
-      "op": "update",
-      "path": "/Users/Zaria Burton/Pictures/Zaria/it's a me.jpeg",
-      "changes": {
-        "content": "https://centari2013.github.io/portfolio-pictures/photo-03.webp",
-        "contentMode": "url",
-        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-03.webp"
-      }
-    },
-    {
-      "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Roman/stare.jpeg",
       "changes": {
         "content": "https://centari2013.github.io/portfolio-pictures/photo-04.webp",
@@ -148,6 +121,57 @@
         "content": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.jpeg",
         "contentMode": "url",
         "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.jpeg"
+      }
+    },
+    {
+      "op": "remove",
+      "path": "/Users/Zaria Burton/Pictures/Zaria/hiiii.jpeg"
+    },
+    {
+      "op": "remove",
+      "path": "/Users/Zaria Burton/Pictures/Zaria/mel medarda.jpeg"
+    },
+    {
+      "op": "remove",
+      "path": "/Users/Zaria Burton/Pictures/Zaria/it's a me.jpeg"
+    },
+    {
+      "op": "add",
+      "path": "/Users/Zaria Burton/Pictures/Zaria",
+      "entry": {
+        "_type": "portfolioEntry",
+        "kind": "file",
+        "name": "georgia",
+        "extension": "jpeg",
+        "content": "https://centari2013.github.io/portfolio-pictures/zaria-georgia.jpeg",
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/zaria-georgia.jpeg",
+        "contentMode": "url"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/Users/Zaria Burton/Pictures/Zaria",
+      "entry": {
+        "_type": "portfolioEntry",
+        "kind": "file",
+        "name": "halloween",
+        "extension": "jpeg",
+        "content": "https://centari2013.github.io/portfolio-pictures/zaria-halloween.jpeg",
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/zaria-halloween.jpeg",
+        "contentMode": "url"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/Users/Zaria Burton/Pictures/Zaria",
+      "entry": {
+        "_type": "portfolioEntry",
+        "kind": "file",
+        "name": "what’s up",
+        "extension": "jpeg",
+        "content": "https://centari2013.github.io/portfolio-pictures/zaria-whats-up.jpeg",
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/zaria-whats-up.jpeg",
+        "contentMode": "url"
       }
     }
   ]
