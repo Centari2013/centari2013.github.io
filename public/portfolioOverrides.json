@@ -34,81 +34,81 @@
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Zaria/hiiii.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-01.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-01.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-01.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-01.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Zaria/mel medarda.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-02.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-02.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-02.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-02.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Zaria/it's a me.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-03.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-03.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-03.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-03.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Roman/stare.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-04.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-04.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-04.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-04.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Roman/harness.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-05.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-05.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-05.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-05.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Roman/Ro & Aragog.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-06.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-06.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-06.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-06.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Roman/dusty boi.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-07.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-07.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-07.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-07.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Roman/Big Chillin.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-08.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-08.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-08.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-08.webp"
       }
     },
     {
       "op": "update",
       "path": "/Users/Zaria Burton/Pictures/Roman/yum.jpeg",
       "changes": {
-        "content": "/portfolio-pictures/photo-09.webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/photo-09.webp",
         "contentMode": "url",
-        "assetUrl": "/portfolio-pictures/photo-09.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-09.webp"
       }
     }
   ]
