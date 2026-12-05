@@ -118,10 +118,10 @@
         "_type": "portfolioEntry",
         "kind": "file",
         "name": "peekaboo",
-        "extension": "webp",
-        "content": "https://centari2013.github.io/portfolio-pictures/roman-peekaboo.webp",
+        "extension": "jpeg",
+        "content": "https://centari2013.github.io/portfolio-pictures/roman-peekaboo.jpeg",
         "contentMode": "url",
-        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-peekaboo.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-peekaboo.jpeg"
       }
     },
     {
@@ -131,10 +131,10 @@
         "_type": "portfolioEntry",
         "kind": "file",
         "name": "gentleman",
-        "extension": "webp",
-        "content": "https://centari2013.github.io/portfolio-pictures/roman-gentleman.webp",
+        "extension": "jpeg",
+        "content": "https://centari2013.github.io/portfolio-pictures/roman-gentleman.jpeg",
         "contentMode": "url",
-        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-gentleman.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-gentleman.jpeg"
       }
     },
     {
@@ -144,10 +144,10 @@
         "_type": "portfolioEntry",
         "kind": "file",
         "name": "accidental selfie",
-        "extension": "webp",
-        "content": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.webp",
+        "extension": "jpeg",
+        "content": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.jpeg",
         "contentMode": "url",
-        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.webp"
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.jpeg"
       }
     }
   ]
