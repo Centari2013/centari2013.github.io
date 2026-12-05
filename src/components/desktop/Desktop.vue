@@ -19,7 +19,18 @@
           :initialPosition="getRandomPosition(file.item)"
         />
     </template>
-    <div id="filespace">
+    <section v-if="startHereItems.length" class="start-here" aria-labelledby="start-here-title">
+      <h1 id="start-here-title">Start Here</h1>
+      <div class="start-here-actions">
+        <button
+          v-for="action in startHereItems"
+          :key="action.label"
+          type="button"
+          @click="openFeaturedFile(action.item)"
+        >{{ action.label }}</button>
+      </div>
+    </section>
+    <div id="filespace" :class="{ 'with-start-here': startHereItems.length }">
       <div 
             v-for="item in desktopContents" 
             :key="item.name" 
@@ -71,6 +82,7 @@ import FileWindow from '@/components/windows/FileWindow.vue';
 import { storeToRefs } from 'pinia';
 import makeDirectoryItems from '@/components/utilities/makeDirectoryItems';
 import { makeFileItems } from '@/components/utilities/makeFileItems';
+import { findDirectoryByPath } from '@/components/utilities/shortcutMetadata';
 import { openFile } from '@/components/utilities/openFile';
 import { openDirectoryInFileManager } from '@/components/utilities/openDirectory';
 import { useIsMobile } from "@/components/utilities/useIsMobile";
@@ -80,6 +92,16 @@ const windowRefs = reactive({});
 
 provide('windowRefs', windowRefs);
 const desktopContents = ref([]);
+const startHereItems = ref([]);
+const featuredFiles = [
+  { label: 'View résumé', folder: '~/Documents', name: 'Resume', extension: 'md' },
+  {
+    label: 'Pillows & Fibers case study',
+    folder: '~/Projects/Pillows and Fibers',
+    name: 'P&F Case Study',
+    extension: 'html',
+  },
+];
 const appsStore = useAppsStore();
 const { openApps, openFiles } = storeToRefs(appsStore);
 const fmId = 'file_manager'
@@ -110,6 +132,24 @@ const getDesktopContents = () => {
   return contentsList;
 };
 
+const getFeaturedFiles = () => featuredFiles.flatMap((action) => {
+  const directory = findDirectoryByPath(action.folder);
+  if (!directory) return [];
+  const item = makeFileItems(SystemModule.list_files(directory)).find(
+    (file) => file.name === action.name && file.exten === action.extension,
+  );
+  return item ? [{ label: action.label, item }] : [];
+});
+
+const openFeaturedFile = (item) => {
+  const existing = openFiles.value.find((file) => file.item.object.$$.ptr === item.object.$$.ptr);
+  if (existing && !existing.minimized) {
+    appsStore.bringFileToFront(existing.item);
+    return;
+  }
+  openFile(item);
+};
+
 const randomPositions = new Map();
 
 const getRandomPosition = (id) => {
@@ -138,6 +178,7 @@ onMounted(() => {
     loader.checkpoint()
     try {
       await bootstrapFilesystem();
+      startHereItems.value = getFeaturedFiles();
       console.log("SystemModule filesystem initialized from manifest.");
     } catch (error) {
       console.error("Failed to initialize filesystem", error);
@@ -167,6 +208,58 @@ onMounted(() => {
   grid-template-columns: repeat(auto-fit, minmax(150px, max-content));
   grid-auto-rows: 150px;
   pointer-events: auto; /* let clicks through to files */
+}
+
+#filespace.with-start-here {
+  top: 8rem;
+}
+
+.start-here {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  z-index: 1;
+  width: min(28rem, calc(100% - 1.7rem));
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--color-primary-base);
+  background: var(--color-primary-dark-deep);
+  color: var(--color-primary-bg);
+  box-shadow: 0 0 0.8rem #ff0a8c40;
+}
+
+.start-here h1 {
+  margin: 0 0 0.35rem;
+  color: var(--color-accent-yellow-base);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+}
+
+.start-here-actions {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.start-here-actions button {
+  min-height: 44px;
+  flex: 1 1 auto;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--color-primary-accent-light);
+  background: var(--color-primary-dark-base);
+  color: var(--color-primary-bg);
+  font: inherit;
+  font-size: 0.83rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.start-here-actions button:hover {
+  border-color: var(--color-alerts-base);
+}
+
+.start-here-actions button:focus-visible {
+  outline: 2px solid var(--color-alerts-base);
+  outline-offset: 2px;
 }
 
 .d :deep(path),

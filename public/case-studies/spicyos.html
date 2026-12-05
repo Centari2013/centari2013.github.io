@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SpicyOS Case Study | Zaria Burton</title><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500&display=swap');
+.cs{max-width:720px;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+.cs-eyebrow{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--color-text-tertiary);margin-bottom:.75rem}
+.cs-title{font-family:'DM Serif Display',var(--font-serif),serif;font-size:2.4rem;line-height:1.15;color:var(--color-text-primary);margin-bottom:1rem}
+.cs-title em{font-style:italic;color:var(--color-text-secondary)}
+.cs-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:2.5rem}
+.cs-tag{font-size:12px;font-weight:500;padding:4px 12px;border-radius:20px;border:0.5px solid var(--color-border-secondary);color:var(--color-text-secondary)}
+.cs-rule{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:2.5rem 0}
+.cs-section-label{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-tertiary);margin-bottom:.5rem}
+.cs-h2{font-family:'DM Serif Display',var(--font-serif),serif;font-size:1.5rem;line-height:1.2;margin-bottom:1rem;color:var(--color-text-primary)}
+.cs-p{font-size:15px;line-height:1.75;color:var(--color-text-secondary);margin-bottom:1rem}
+.cs-p:last-child{margin-bottom:0}
+.cs-pull{font-family:'DM Serif Display',var(--font-serif),serif;font-size:1.15rem;font-style:italic;line-height:1.5;color:var(--color-text-primary);border-left:2px solid var(--color-border-primary);padding-left:1.25rem;margin:1.75rem 0}
+.timeline{margin:2rem 0;display:flex;flex-direction:column;gap:0}
+.tl-item{display:flex;gap:1rem;align-items:flex-start}
+.tl-left{display:flex;flex-direction:column;align-items:center;width:32px;flex-shrink:0}
+.tl-dot{width:10px;height:10px;border-radius:50%;background:var(--color-text-primary);flex-shrink:0;margin-top:5px}
+.tl-line{width:1px;background:var(--color-border-tertiary);flex:1;min-height:28px}
+.tl-item:last-child .tl-line{display:none}
+.tl-content{padding-bottom:1.5rem;flex:1}
+.tl-step{font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--color-text-tertiary);margin-bottom:2px}
+.tl-title{font-size:15px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px}
+.tl-desc{font-size:14px;line-height:1.6;color:var(--color-text-secondary)}
+.finding-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:1.75rem 0}
+.finding-card{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:1rem 1.1rem}
+.finding-icon{width:28px;height:28px;display:flex;align-items:center;justify-content:center;margin-bottom:.6rem}
+.finding-icon svg{width:18px;height:18px;stroke:var(--color-text-secondary);fill:none;stroke-width:1.5}
+.finding-label{font-size:12px;font-weight:500;color:var(--color-text-primary);margin-bottom:3px}
+.finding-desc{font-size:12px;line-height:1.5;color:var(--color-text-secondary)}
+.decision-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:1.75rem 0}
+.dec-card{border-radius:var(--border-radius-md);padding:1rem 1.1rem;border:0.5px solid var(--color-border-tertiary)}
+.dec-label{font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.5rem}
+.dec-label.in-scope{color:#0F6E56}
+.dec-label.out-scope{color:#993C1D}
+.dec-item{font-size:13px;line-height:1.6;color:var(--color-text-secondary);padding:3px 0;border-bottom:0.5px solid var(--color-border-tertiary)}
+.dec-item:last-child{border-bottom:none}
+.outcome-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:1.75rem 0}
+.outcome-stat{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:1rem;text-align:center}
+.outcome-num{font-family:'DM Serif Display',var(--font-serif),serif;font-size:2rem;color:var(--color-text-primary);display:block;line-height:1}
+.outcome-label{font-size:12px;color:var(--color-text-secondary);margin-top:4px;display:block;line-height:1.4}
+.reflection{background:var(--color-background-secondary);border-radius:var(--border-radius-lg);padding:1.5rem 1.75rem;margin:1.75rem 0}
+.reflection p{font-size:14px;line-height:1.7;color:var(--color-text-secondary)}
+.reflection p+p{margin-top:.75rem}
+.cs-footer{display:flex;align-items:center;justify-content:space-between;margin-top:3rem;padding-top:1.5rem;border-top:0.5px solid var(--color-border-tertiary);flex-wrap:wrap;gap:12px}
+.cs-footer-name{font-size:13px;font-weight:500;color:var(--color-text-primary)}
+.cs-footer-note{font-size:12px;color:var(--color-text-tertiary)}
+</style><style>
+:root{color-scheme:dark;--color-text-primary:#fbedfa;--color-text-secondary:#e7cfe5;--color-text-tertiary:#bc9ebf;--color-background-secondary:#240f30;--color-border-primary:#885783;--color-border-secondary:#603a61;--color-border-tertiary:#492947;--border-radius-lg:16px;--border-radius-md:10px;--font-serif:"DM Serif Display",Georgia,serif}
+html{background:#160b20}body{margin:0;color:var(--color-text-primary);font:16px/1.5 "DM Sans",system-ui,sans-serif}
+</style></head><body>
+
+<div class="cs">
+  <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Systems engineering and creative development case study: SpicyOS — browser-based fake operating system portfolio</h2>
+
+  <p class="cs-eyebrow">Systems Engineering / Creative Development — Case Study</p>
+  <h1 class="cs-title">You're reading this <em>inside the thing it's about.</em></h1>
+  <div class="cs-meta">
+    <span class="cs-tag">C++ / Emscripten</span>
+    <span class="cs-tag">WebAssembly</span>
+    <span class="cs-tag">Vue 3</span>
+    <span class="cs-tag">Pinia</span>
+    <span class="cs-tag">GSAP</span>
+    <span class="cs-tag">Xterm.js</span>
+    <span class="cs-tag">GitHub-managed content</span>
+    <span class="cs-tag">augmented-ui</span>
+    <span class="cs-tag">GitHub Pages</span>
+    <span class="cs-tag">Personal project</span>
+    <span class="cs-tag">Live</span>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Overview</p>
+  <h2 class="cs-h2">A tribute to an old dream — wrapped in something that actually works</h2>
+  <p class="cs-p">I've always wanted to build an OS. Not a toy, not a tutorial project — a real one. I also know myself well enough to know I don't have the patience for bare-metal kernel development. So I made a different choice: take a C++ POSIX shell I built as a personal challenge, compile it to WebAssembly, wrap it in a cyberpunk Vue desktop, wire it to a CMS, and call it a portfolio.</p>
+  <p class="cs-p">SpicyOS is what happens when a systems instinct meets a creative one. It's interactive on purpose. Instead of making people scroll past a list of projects, I built something they can actually explore — boot animations, a real terminal, draggable windows, folders, and file previews. Hiring managers and collaborators can just... use it.</p>
+  <div class="cs-pull">It's a fake OS. But the C++ is real, the filesystem is real, and the case study you're reading is living inside it right now.</div>
+  <p class="cs-p">The filesystem lives in a GitHub-managed JSON manifest with a small set of overrides. GitHub Actions publishes changes to GitHub Pages. The browser loads that file at startup, so I can update the portfolio without recompiling the C++ shell.</p>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">My role</p>
+  <h2 class="cs-h2">Every layer, from C++ to CSS</h2>
+  <p class="cs-p">This is a fully solo personal project. I wrote the C++ shell, compiled it through Emscripten, built the Vue desktop, designed the window management system, implemented the file viewer, browser, and terminal, migrated the content from Sanity to GitHub, designed the cyberpunk aesthetic with augmented-ui, and wired the GitHub Actions deployment pipeline. There's no team and no external codebase this is built on top of — the WASM core is mine.</p>
+  <p class="cs-p">It's also a living project. I add to it, break things, fix them, and ship updates gradually — the same way you'd maintain any real piece of software.</p>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">The hard part</p>
+  <h2 class="cs-h2">Crossing wires between two memory models</h2>
+  <p class="cs-p">The hardest thing about SpicyOS was bridging C++ and JavaScript through Emscripten — not conceptually, but in practice. The two environments have fundamentally different ideas about memory, ownership, and how data moves. Making them agree, reliably, required a lot of iteration and a few memorable mistakes.</p>
+
+  <div class="finding-grid">
+    <div class="finding-card">
+      <div class="finding-icon">
+        <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </div>
+      <p class="finding-label">C++ → WASM pipeline</p>
+      <p class="finding-desc">The C++ shell is compiled via Emscripten into a WASM module. Getting the build pipeline stable — flags, exports, memory settings, Vite integration — was the first real wall.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon">
+        <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+      </div>
+      <p class="finding-label">WASM ↔ Vue memory bridge</p>
+      <p class="finding-desc">The filesystem manifest has to cross the JS/WASM boundary at runtime. Pointers, object lifetimes, and type conversions between the two worlds required careful handling to avoid silent corruption.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon">
+        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+      </div>
+      <p class="finding-label">GitHub manifest → filesystem hydration</p>
+      <p class="finding-desc">The app loads the GitHub-managed manifest, applies targeted overrides, and passes the folder tree to the C++ module. It indexes shortcuts after the filesystem is built, so they can resolve against the complete tree.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <p class="finding-label">OS metaphor in Vue</p>
+      <p class="finding-desc">Desktop, dock, taskbar, multi-window z-index management, focus tracking, minimized state, drag, resize — all of it coordinated through a single Pinia store. Designing the state model was its own problem.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon">
+        <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <p class="finding-label">GSAP animation layer</p>
+      <p class="finding-desc">Boot sequence, window open/close, dock animations, and focus transitions all run through GSAP. Getting animations to feel snappy without fighting Vue's reactivity system took deliberate sequencing.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <p class="finding-label">No rebuild to update content</p>
+      <p class="finding-desc">Small content edits go in an overrides file. Full case studies and their images load when opened instead of riding along with the startup manifest. Content changes still publish through GitHub Actions, but they do not require a C++ rebuild.</p>
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Process</p>
+  <h2 class="cs-h2">Shell first. Then make it beautiful.</h2>
+  <p class="cs-p">SpicyOS grew in layers over months. The C++ shell existed before the portfolio concept — the decision was to build the portfolio around what I'd already made, not the other way around.</p>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Origin</p>
+        <p class="tl-title">The C++ shell challenge</p>
+        <p class="tl-desc">Started as a personal systems challenge — implementing POSIX-like shell behavior in C++ because I've always wanted to build an OS and needed somewhere to put that energy. The filesystem, directory traversal, and command interpretation came first, before any browser context existed.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 1</p>
+        <p class="tl-title">WASM compilation pipeline</p>
+        <p class="tl-desc">Compiled the C++ shell through Emscripten and got it running in the browser. Configured the Vite build to include the WASM binary and data files, exposed the right functions to JavaScript, and sorted out the memory and pointer model between the two worlds.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 2</p>
+        <p class="tl-title">Vue desktop shell</p>
+        <p class="tl-desc">Built the OS metaphor on top: Desktop.vue as the window manager, Pinia for app and window lifecycle state, draggable and resizable windows, z-index and focus tracking, dock and taskbar with GSAP animations. The desktop reads directly from the WASM filesystem to render icons and folders.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 3</p>
+        <p class="tl-title">From Sanity to GitHub-managed content</p>
+        <p class="tl-desc">Sanity was the first external content source. I later moved the manifest and targeted overrides into the GitHub repository, keeping the nested filesystem and shortcuts intact. GitHub Pages now serves the content alongside the app.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 4</p>
+        <p class="tl-title">Apps and content layer</p>
+        <p class="tl-desc">Built out the individual apps: terminal (Xterm.js + WASM command handling), file manager (two-pane navigation with WASM directory traversal, back/forward history), file viewer (markdown, text, images, PDFs, HTML), and in-app browser (sandboxed iframe with safe URL passing). Export via jsPDF bridge.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Ongoing</p>
+        <p class="tl-title">Continuously shipping</p>
+        <p class="tl-desc">SpicyOS is a living project. Shortcut resolution, directory navigation, the file rendering pipeline, and the GitHub-managed content workflow have all been iterated since the initial launch. The roadmap is real and active.</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Scope decisions</p>
+  <h2 class="cs-h2">What's running — and what's still on the roadmap</h2>
+
+  <div class="decision-row">
+    <div class="dec-card">
+      <p class="dec-label in-scope">Shipped & live</p>
+      <p class="dec-item">C++ / WASM filesystem engine</p>
+      <p class="dec-item">Desktop workspace + window manager</p>
+      <p class="dec-item">GitHub-managed filesystem manifest and overrides</p>
+      <p class="dec-item">Terminal (Xterm.js + WASM commands)</p>
+      <p class="dec-item">File manager (two-pane, WASM traversal)</p>
+      <p class="dec-item">File viewer (markdown, HTML, media, PDF)</p>
+      <p class="dec-item">In-app browser</p>
+      <p class="dec-item">GSAP boot + window animations</p>
+      <p class="dec-item">GitHub Actions deployment pipeline</p>
+    </div>
+    <div class="dec-card">
+      <p class="dec-label out-scope">On the roadmap</p>
+      <p class="dec-item">opendir integration for desktop directory icons</p>
+      <p class="dec-item">C++ metadata handling + name collision rules</p>
+      <p class="dec-item">Shell path handling improvements</p>
+      <p class="dec-item">Automated test suite</p>
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Outcomes</p>
+  <h2 class="cs-h2">A live OS. In a browser. Maintained like real software.</h2>
+
+  <div class="outcome-row">
+    <div class="outcome-stat">
+      <span class="outcome-num">2</span>
+      <span class="outcome-label">languages bridged — C++ and JavaScript via WASM</span>
+    </div>
+    <div class="outcome-stat">
+      <span class="outcome-num">0</span>
+      <span class="outcome-label">rebuilds needed to update OS content</span>
+    </div>
+    <div class="outcome-stat">
+      <span class="outcome-num">1</span>
+      <span class="outcome-label">portfolio that nobody else has</span>
+    </div>
+    <div class="outcome-stat">
+      <span class="outcome-num">∞</span>
+      <span class="outcome-label">scrolled past boring white portfolios</span>
+    </div>
+  </div>
+
+  <p class="cs-p">SpicyOS is live, stable, and actively maintained. GitHub Actions publishes the app and its content to GitHub Pages. More importantly, it does what it was supposed to do: it makes people actually engage with the portfolio instead of skimming it.</p>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Reflection</p>
+  <h2 class="cs-h2">Homage, recursion, and what crossing wires actually teaches you</h2>
+  <div class="reflection">
+    <p>The C++/Emscripten bridge is the part I think about most. When two environments have fundamentally different memory models and you're trying to make them cooperate, the errors are often silent — things seem to work until they don't, and the cause is three layers down. Working through that forced me to actually understand what WASM is doing, not just use it as a black box. That's the value of building something harder than you need to.</p>
+    <p>The recursive thing is real and intentional. This case study was written to live inside SpicyOS, opened as a file in the OS's own file viewer, describing the system that's currently rendering it. That's not a gimmick — it's the point. The medium is the portfolio.</p>
+    <p>SpicyOS is also my honest answer to a question I couldn't stop asking: what would I build if I built it for myself? Something expressive, something systems-grounded, something that reflects how I actually think. The answer turned out to be a fake OS. I think that says something accurate about me.</p>
+  </div>
+
+  <div class="cs-footer">
+    <span class="cs-footer-name">Zaria Burton — Systems Engineering & Creative Development</span>
+    <span class="cs-footer-note">Personal project · Live · centari2013.github.io</span>
+  </div>
+</div>
+</body></html>

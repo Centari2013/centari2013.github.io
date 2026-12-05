@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Study — A Rising Little Stars Academy | Zaria Burton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "DM Sans", system-ui, sans-serif; color: #1a0a10; background: transparent; line-height: 1.6; }
+.cs { max-width: 760px; margin: 0 auto; padding: 3rem 2rem 5rem; }
+.cs-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: #5c1a30; margin-bottom: .75rem; }
+.cs-title { font-family: "DM Serif Display", Georgia, serif; font-size: 2.6rem; line-height: 1.15; color: #1a0a10; margin-bottom: 1rem; }
+.cs-title em { font-style: italic; color: #6b0f2a; }
+.cs-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 2.5rem; }
+.cs-tag { font-size: 12px; font-weight: 500; padding: 4px 14px; border-radius: 20px; border: 1.5px solid #6b0f2a; color: #6b0f2a; background: rgba(255,255,255,0.35); }
+.cs-rule { border: none; border-top: 1px solid rgba(100,20,50,0.25); margin: 2.5rem 0; }
+.cs-section-label { font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #5c1a30; margin-bottom: .5rem; }
+.cs-h2 { font-family: "DM Serif Display", Georgia, serif; font-size: 1.5rem; line-height: 1.2; margin-bottom: 1rem; color: #1a0a10; }
+.cs-p { font-size: 15px; line-height: 1.75; color: #2d0f1e; margin-bottom: 1rem; }
+.cs-p:last-child { margin-bottom: 0; }
+.cs-pull { font-family: "DM Serif Display", Georgia, serif; font-size: 1.15rem; font-style: italic; line-height: 1.5; color: #1a0a10; border-left: 2.5px solid #6b0f2a; padding-left: 1.25rem; margin: 1.75rem 0; }
+.spec-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 1.75rem 0; }
+.spec-card { background: rgba(255,255,255,0.45); border-radius: 8px; padding: .9rem 1rem; border: 1px solid rgba(100,20,50,0.2); }
+.spec-label { font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: #5c1a30; margin-bottom: 4px; }
+.spec-value { font-size: 14px; font-weight: 500; color: #1a0a10; line-height: 1.4; }
+.content-list { margin: 1.5rem 0; display: flex; flex-direction: column; gap: 8px; }
+.content-item { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.6; color: #2d0f1e; padding: .75rem 1rem; background: rgba(255,255,255,0.45); border-radius: 8px; border: 1px solid rgba(100,20,50,0.15); }
+.content-item-dot { width: 6px; height: 6px; border-radius: 50%; background: #6b0f2a; flex-shrink: 0; margin-top: 7px; }
+.content-item-source { font-size: 11px; font-weight: 500; margin-left: auto; color: #5c1a30; white-space: nowrap; padding-left: 12px; flex-shrink: 0; }
+.decision-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 1.75rem 0; }
+.dec-card { border-radius: 8px; padding: 1rem 1.1rem; border: 1px solid rgba(100,20,50,0.2); background: rgba(255,255,255,0.45); }
+.dec-label { font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .5rem; }
+.dec-label.given { color: #0a4a2e; }
+.dec-label.authored { color: #0d4a8a; }
+.dec-item { font-size: 13px; line-height: 1.6; color: #2d0f1e; padding: 4px 0; border-bottom: 1px solid rgba(100,20,50,0.15); }
+.dec-item:last-child { border-bottom: none; }
+.reflection { background: rgba(255,255,255,0.45); border-radius: 12px; padding: 1.5rem 1.75rem; margin: 1.75rem 0; border: 1px solid rgba(100,20,50,0.2); }
+.reflection p { font-size: 14px; line-height: 1.7; color: #2d0f1e; }
+.reflection p + p { margin-top: .75rem; }
+.cs-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(100,20,50,0.25); flex-wrap: wrap; gap: 12px; }
+.cs-footer-name { font-size: 13px; font-weight: 500; color: #1a0a10; }
+.cs-footer-note { font-size: 12px; color: #5c1a30; }
+.visual-section { margin: 2rem 0; }
+.visual-label { font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #5c1a30; margin-bottom: .75rem; }
+.source-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 1rem 0; }
+.src-panel { border-radius: 8px; overflow: hidden; border: 1px solid rgba(100,20,50,0.2); }
+.src-label { font-size: 11px; font-weight: 500; padding: 6px 10px; letter-spacing: .06em; text-transform: uppercase; color: #5c1a30; background: rgba(255,255,255,0.5); }
+.src-img { width: 100%; display: block; max-height: 420px; object-fit: cover; object-position: top; }
+.single-visual { border-radius: 8px; overflow: hidden; border: 1px solid rgba(100,20,50,0.2); margin: 1rem 0; }
+.single-visual img { width: 100%; display: block; }
+.annotation { background: rgba(255,255,255,0.45); border-radius: 8px; padding: .9rem 1.1rem; margin: .75rem 0; font-size: 13px; line-height: 1.6; color: #2d0f1e; border-left: 2.5px solid rgba(100,20,50,0.3); }
+.annotation strong { color: #1a0a10; font-weight: 500; }
+.annotation.note-good { border-left-color: #0a4a2e; }
+@media (max-width: 540px) {
+  .cs-title { font-size: 1.9rem; }
+  .decision-row, .source-pair { grid-template-columns: 1fr; }
+  .cs { padding: 2rem 1.25rem 4rem; }
+}
+</style>
+</head>
+<body>
+<div class="cs">
+
+  <p class="cs-eyebrow">Web Design / Content Architecture — Case Study</p>
+  <h1 class="cs-title">A childcare academy's web presence, <em>built in a day</em></h1>
+  <div class="cs-meta">
+    <span class="cs-tag">Single-page website</span>
+    <span class="cs-tag">Content translation</span>
+    <span class="cs-tag">Bilingual audience</span>
+    <span class="cs-tag">Wix</span>
+    <span class="cs-tag">Brand fidelity</span>
+    <span class="cs-tag">2–3 hours</span>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Overview</p>
+  <h2 class="cs-h2">Offline materials, translated online — fast</h2>
+  <p class="cs-p">A Rising Little Stars Academy is a bilingual childcare and learning center in Hialeah, FL, serving children from birth to five years old. The academy operates a Step Up scholarship program alongside standard enrollment — but had no web presence to communicate any of it to prospective families.</p>
+  <p class="cs-p">The client had existing brand materials: a logo, a marketing flyer, and two internal documents covering their instructional program and fee schedule. The ask was simple: turn these into a live single-page Wix website, fast.</p>
+  <div class="cs-pull">No discovery phase. No audit. Just: here are the materials, here is the brand — make something that works.</div>
+
+  <div class="spec-row">
+    <div class="spec-card">
+      <p class="spec-label">Timeline</p>
+      <p class="spec-value">2–3 hours, same day</p>
+    </div>
+    <div class="spec-card">
+      <p class="spec-label">Deliverable</p>
+      <p class="spec-value">Single-page Wix site</p>
+    </div>
+    <div class="spec-card">
+      <p class="spec-label">Audience</p>
+      <p class="spec-value">Bilingual families, Hialeah FL</p>
+    </div>
+    <div class="spec-card">
+      <p class="spec-label">Status</p>
+      <p class="spec-value">Live — arisinglittlestaracademy.com</p>
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Source materials</p>
+  <h2 class="cs-h2">What I was given to work with</h2>
+  <p class="cs-p">Three source documents — a bilingual marketing flyer, a Step Up program description, and a fee schedule — plus a logo PDF. No wireframes, no content doc, no direction on structure. My job was to extract what mattered and make it flow.</p>
+
+  <div class="visual-section">
+    <p class="visual-label">Marketing flyer → finished site</p>
+    <div class="source-pair">
+      <div class="src-panel">
+        <div class="src-label">Source — marketing flyer</div>
+        <img loading="lazy" decoding="async" class="src-img" src="./a-rising-little-star-1.webp" alt="Original A Rising Little Stars marketing flyer — bilingual, colorful, with contact info and photography">
+      </div>
+      <div class="src-panel">
+        <div class="src-label">Finished site</div>
+        <img loading="lazy" decoding="async" class="src-img" src="./a-rising-little-star-2.webp" alt="Finished single-page Wix site for A Rising Little Stars Academy">
+      </div>
+    </div>
+    <div class="annotation note-good">
+      <strong>What carried through:</strong> Bilingual framing, photography, brand colors, and contact details from the flyer. The site adds structural hierarchy the flyer couldn't provide — sectioned programs, a clear fee breakdown, a dedicated enrollment CTA, and a "Why Choose Us" section written from scratch.
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">The work</p>
+  <h2 class="cs-h2">Content architecture from raw materials</h2>
+  <p class="cs-p">The challenge wasn't design — the brand was established. The challenge was structural: three source documents with overlapping information had to be organized into a coherent single-page flow that a parent could read in under two minutes and leave knowing whether to enroll.</p>
+  <p class="cs-p">I mapped all provided content to page sections, identified what was missing (a "why choose us" hook that none of the documents included), wrote that section myself, and assembled the full page in Wix using the existing visual identity.</p>
+
+  <div class="content-list">
+    <div class="content-item"><div class="content-item-dot"></div><span>Brand identity — logo, colors, typeface, tone</span><span class="content-item-source">Logo PDF + flyer</span></div>
+    <div class="content-item"><div class="content-item-dot"></div><span>Hero messaging — bilingual tagline, enrollment status, age range</span><span class="content-item-source">Flyer</span></div>
+    <div class="content-item"><div class="content-item-dot"></div><span>Program description — Step Up, part-time, full-time, afterschool options</span><span class="content-item-source">Program doc</span></div>
+    <div class="content-item"><div class="content-item-dot"></div><span>Fee schedule — weekly/daily rates, registration fee, annual costs</span><span class="content-item-source">Fees doc</span></div>
+    <div class="content-item"><div class="content-item-dot"></div><span>Contact information — phone, address, social media</span><span class="content-item-source">Flyer</span></div>
+    <div class="content-item"><div class="content-item-dot"></div><span>"Why choose us" value proposition section</span><span class="content-item-source">Written by me</span></div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Decisions</p>
+  <h2 class="cs-h2">What I was given vs. what I contributed</h2>
+  <p class="cs-p">Fast-turnaround projects require clear thinking about what's yours to decide and what isn't. I kept all visual and brand decisions true to the existing materials — the academy already had a strong, recognizable identity. My contribution was structural and editorial.</p>
+
+  <div class="decision-row">
+    <div class="dec-card">
+      <p class="dec-label given">Client-provided</p>
+      <p class="dec-item">Logo and full brand identity</p>
+      <p class="dec-item">All program and fee content</p>
+      <p class="dec-item">Bilingual framing (EN + ES)</p>
+      <p class="dec-item">Photography and imagery</p>
+      <p class="dec-item">Contact details and social links</p>
+    </div>
+    <div class="dec-card">
+      <p class="dec-label authored">My contribution</p>
+      <p class="dec-item">Page structure and section order</p>
+      <p class="dec-item">"Why choose us" copy</p>
+      <p class="dec-item">Content hierarchy decisions</p>
+      <p class="dec-item">Information flow for parent audience</p>
+      <p class="dec-item">Wix layout and implementation</p>
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Reflection</p>
+  <h2 class="cs-h2">What this project demonstrates</h2>
+  <div class="reflection">
+    <p>This wasn't a complex engagement — and it doesn't need to be framed as one. What it shows is a different and equally useful skill set: the ability to take unstructured source material, make fast structural decisions, and produce something functional and live within hours.</p>
+    <p>The bilingual audience (Hialeah has a predominantly Spanish-speaking population) informed how content was presented — the existing flyer was already bilingual, and carrying that through to the web was a deliberate choice, not a default. A parent looking for childcare in that community needs to feel addressed, not translated at.</p>
+    <p>Speed and fidelity to an existing brand are their own discipline. Knowing what not to change is as important as knowing what to build.</p>
+  </div>
+
+  <div class="cs-footer">
+    <span class="cs-footer-name">Zaria Burton — Web Design & Content Architecture</span>
+    <span class="cs-footer-note">2–3 hrs · Solo · Wix · Live</span>
+  </div>
+</div>
+</body>
+</html>

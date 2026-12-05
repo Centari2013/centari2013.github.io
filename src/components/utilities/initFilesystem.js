@@ -136,6 +136,28 @@ function applyManifestOverrides(manifest, overrides) {
   return manifest;
 }
 
+// The WASM file object retains the content string, not the manifest's URL metadata.
+function resolveRelativeFileUrls(manifest, manifestUrl) {
+  const base = new URL(manifestUrl, window.location.href);
+  const visit = (entries) => {
+    if (!Array.isArray(entries)) return;
+
+    for (const entry of entries) {
+      if (entry?._type === 'remoteFolder') {
+        visit(entry.entries);
+      } else if (entry?._type === 'portfolioEntry' &&
+                 entry.kind === 'file' && entry.contentMode === 'url' &&
+                 typeof entry.content === 'string' && entry.content.startsWith('./')) {
+        const url = new URL(entry.content, base);
+        if (url.origin === base.origin) entry.content = url.href;
+      }
+    }
+  };
+
+  visit(manifest.filesystem);
+  visit(manifest.desktop);
+}
+
 async function fetchPortfolioOverrides() {
   return fetchJson(getPublicAssetUrl('portfolioOverrides.json'), { optional: true });
 }
@@ -145,6 +167,7 @@ export async function initFilesystem(manifestUrl = getPublicAssetUrl('portfolioM
 
   const overrides = await fetchPortfolioOverrides();
   applyManifestOverrides(manifest, overrides);
+  resolveRelativeFileUrls(manifest, manifestUrl);
 
   registerShortcutManifest(manifest);
 

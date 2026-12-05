@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Study — Pillows & Fibers Inc. | Zaria Burton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "DM Sans", system-ui, sans-serif; color: #1a0a10; background: transparent; line-height: 1.6; }
+.cs { max-width: 760px; margin: 0 auto; padding: 3rem 2rem 5rem; }
+.cs-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: #5c1a30; margin-bottom: .75rem; }
+.cs-title { font-family: "DM Serif Display", Georgia, serif; font-size: 2.6rem; line-height: 1.15; color: #1a0a10; margin-bottom: 1rem; }
+.cs-title em { font-style: italic; color: #6b0f2a; }
+.cs-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 2.5rem; }
+.cs-tag { font-size: 12px; font-weight: 500; padding: 4px 14px; border-radius: 20px; border: 1.5px solid #6b0f2a; color: #6b0f2a; background: rgba(255,255,255,0.35); }
+.cs-rule { border: none; border-top: 1px solid rgba(100,20,50,0.25); margin: 2.5rem 0; }
+.cs-section-label { font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #5c1a30; margin-bottom: .5rem; }
+.cs-h2 { font-family: "DM Serif Display", Georgia, serif; font-size: 1.5rem; line-height: 1.2; margin-bottom: 1rem; color: #1a0a10; }
+.cs-p { font-size: 15px; line-height: 1.75; color: #2d0f1e; margin-bottom: 1rem; }
+.cs-p:last-child { margin-bottom: 0; }
+.cs-pull { font-family: "DM Serif Display", Georgia, serif; font-size: 1.15rem; font-style: italic; line-height: 1.5; color: #1a0a10; border-left: 2.5px solid #6b0f2a; padding-left: 1.25rem; margin: 1.75rem 0; }
+.finding-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin: 1.75rem 0; }
+.finding-card { background: rgba(255,255,255,0.45); border-radius: 8px; padding: 1rem 1.1rem; border: 1px solid rgba(100,20,50,0.2); }
+.finding-icon { width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; margin-bottom: .6rem; }
+.finding-icon svg { width: 18px; height: 18px; stroke: #6b0f2a; fill: none; stroke-width: 1.5; }
+.finding-label { font-size: 12px; font-weight: 500; color: #1a0a10; margin-bottom: 3px; }
+.finding-desc { font-size: 12px; line-height: 1.5; color: #2d0f1e; }
+.timeline { margin: 2rem 0; display: flex; flex-direction: column; }
+.tl-item { display: flex; gap: 1rem; align-items: flex-start; }
+.tl-left { display: flex; flex-direction: column; align-items: center; width: 32px; flex-shrink: 0; }
+.tl-dot { width: 10px; height: 10px; border-radius: 50%; background: #1a0a10; flex-shrink: 0; margin-top: 5px; }
+.tl-line { width: 1px; background: rgba(100,20,50,0.25); flex: 1; min-height: 28px; }
+.tl-item:last-child .tl-line { display: none; }
+.tl-content { padding-bottom: 1.5rem; flex: 1; }
+.tl-step { font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: #5c1a30; margin-bottom: 2px; }
+.tl-title { font-size: 15px; font-weight: 500; color: #1a0a10; margin-bottom: 4px; }
+.tl-desc { font-size: 14px; line-height: 1.6; color: #2d0f1e; }
+.decision-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 1.75rem 0; }
+.dec-card { border-radius: 8px; padding: 1rem 1.1rem; border: 1px solid rgba(100,20,50,0.2); background: rgba(255,255,255,0.45); }
+.dec-label { font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .5rem; }
+.dec-label.in-scope { color: #0a4a2e; }
+.dec-label.out-scope { color: #7a1a00; }
+.dec-item { font-size: 13px; line-height: 1.6; color: #2d0f1e; padding: 4px 0; border-bottom: 1px solid rgba(100,20,50,0.15); }
+.dec-item:last-child { border-bottom: none; }
+.outcome-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 1.75rem 0; }
+.outcome-stat { background: rgba(255,255,255,0.45); border-radius: 8px; padding: 1rem; text-align: center; border: 1px solid rgba(100,20,50,0.2); }
+.outcome-num { font-family: "DM Serif Display", Georgia, serif; font-size: 2rem; color: #1a0a10; display: block; line-height: 1; }
+.outcome-label { font-size: 12px; color: #2d0f1e; margin-top: 4px; display: block; line-height: 1.4; }
+.reflection { background: rgba(255,255,255,0.45); border-radius: 12px; padding: 1.5rem 1.75rem; margin: 1.75rem 0; border: 1px solid rgba(100,20,50,0.2); }
+.reflection p { font-size: 14px; line-height: 1.7; color: #2d0f1e; }
+.reflection p + p { margin-top: .75rem; }
+.cs-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(100,20,50,0.25); flex-wrap: wrap; gap: 12px; }
+.cs-footer-name { font-size: 13px; font-weight: 500; color: #1a0a10; }
+.cs-footer-note { font-size: 12px; color: #5c1a30; }
+.visual-section { margin: 2rem 0; }
+.visual-label { font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #5c1a30; margin-bottom: .75rem; }
+.before-after { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 1rem 0; }
+.ba-panel { border-radius: 8px; overflow: hidden; border: 1px solid rgba(100,20,50,0.2); }
+.ba-label { font-size: 11px; font-weight: 500; padding: 6px 10px; letter-spacing: .06em; text-transform: uppercase; }
+.ba-label.before { background: rgba(180,60,30,0.15); color: #7a1a00; }
+.ba-label.after { background: rgba(30,130,80,0.15); color: #0a4a2e; }
+.ba-img { width: 100%; display: block; max-height: 540px; object-fit: cover; object-position: top; }
+.single-visual { border-radius: 8px; overflow: hidden; border: 1px solid rgba(100,20,50,0.2); margin: 1rem 0; }
+.single-visual img { width: 100%; display: block; }
+.annotation { background: rgba(255,255,255,0.45); border-radius: 8px; padding: .9rem 1.1rem; margin: .75rem 0; font-size: 13px; line-height: 1.6; color: #2d0f1e; border-left: 2.5px solid rgba(100,20,50,0.3); }
+.annotation strong { color: #1a0a10; font-weight: 500; }
+.annotation.note-warn { border-left-color: #8a5200; }
+.annotation.note-good { border-left-color: #0a4a2e; }
+@media (max-width: 540px) {
+  .cs-title { font-size: 1.9rem; }
+  .decision-row, .before-after { grid-template-columns: 1fr; }
+  .cs { padding: 2rem 1.25rem 4rem; }
+}
+</style>
+</head>
+<body>
+<div class="cs">
+  <p class="cs-eyebrow">UX / Information Architecture — Case Study</p>
+  <h1 class="cs-title">From broken links to <em>a site that works</em></h1>
+  <div class="cs-meta">
+    <span class="cs-tag">Information architecture</span>
+    <span class="cs-tag">Content audit</span>
+    <span class="cs-tag">Stakeholder management</span>
+    <span class="cs-tag">Wix / Velo</span>
+    <span class="cs-tag">B2B</span>
+    <span class="cs-tag">Solo project</span>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Overview</p>
+  <h2 class="cs-h2">A manufacturer's website that worked against its own goals</h2>
+  <p class="cs-p">Pillows & Fibers Inc. is a wholesale pillow insert manufacturer in South Florida, selling to workrooms, upholsteries, and draperies businesses. Their website is intentionally non-transactional — it exists to build credibility and convert B2B inquiries, not to process orders. The problem was that it wasn't doing either of those things.</p>
+  <p class="cs-p">Contact forms were broken or inaccessible. Pages were orphaned with no path to them. Scroll anchors pointed nowhere. CTAs were buried under hero imagery. The site's structure had grown organically and haphazardly — nobody had audited it, and nobody had a map of what was there.</p>
+  <div class="cs-pull">The brief was casual: "clean it up, make it more user-friendly, change whatever you think needs fixing." The work was anything but casual.</div>
+  <p class="cs-p">Over 28 days — working in parallel with my administrative duties — I audited the site from scratch, gathered requirements from leadership, restructured the information architecture, repaired all functional issues, removed orphaned content, and built a custom pricing tool that had been a long-standing operational pain point.</p>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">My role</p>
+  <h2 class="cs-h2">Administrative Assistant — in title only</h2>
+  <p class="cs-p">My official title is Administrative Assistant. My actual scope on this project was significantly broader: I served as the internal project lead, the sole auditor, the requirements gatherer, the IA strategist, the implementation resource, and the custom tool developer. I was hired for my technical background, and this project is where that showed up.</p>
+  <p class="cs-p">I worked independently from start to finish. No external agency, no design team, no handoffs. Just me, the existing site, a spreadsheet, and a clear goal: make the site credible and functional before anything else.</p>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Discovery</p>
+  <h2 class="cs-h2">What I found when I started clicking</h2>
+  <p class="cs-p">With no existing documentation, I started by extracting the full sitemap to enumerate every endpoint. Then I clicked through each page manually, tracing how they connected — or didn't. Issues were logged in an Excel tracker by URL, with status flags and descriptions.</p>
+
+  <div class="finding-grid">
+    <div class="finding-card">
+      <div class="finding-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+      <p class="finding-label">Dead contact forms</p>
+      <p class="finding-desc">Multiple forms scattered across the site — none reliably functional. Inquiries were going nowhere.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></div>
+      <p class="finding-label">Orphaned pages</p>
+      <p class="finding-desc">Pages with no navigation path — existing in the CMS, invisible to users, cluttering the structure.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon"><svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></div>
+      <p class="finding-label">Buried CTAs</p>
+      <p class="finding-desc">Hero imagery dominated the page, pushing calls-to-action below where most visitors scroll.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+      <p class="finding-label">Misaligned anchors</p>
+      <p class="finding-desc">Scroll anchors pointed to incorrect positions or nonexistent sections.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+      <p class="finding-label">Disordered content</p>
+      <p class="finding-desc">No clear logic for what lived where, or why.</p>
+    </div>
+    <div class="finding-card">
+      <div class="finding-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <p class="finding-label">No credibility signals</p>
+      <p class="finding-desc">A B2B site's primary job is trust. Broken forms and dead pages do the opposite.</p>
+    </div>
+  </div>
+
+  <div class="visual-section">
+    <p class="visual-label">Homepage — before vs. after</p>
+    <div class="before-after">
+      <div class="ba-panel">
+        <div class="ba-label before">Before</div>
+        <img loading="lazy" decoding="async" class="ba-img" src="./pillows-and-fibers-1.webp" alt="Homepage before — broken hero, misaligned layout, contact form buried in footer">
+      </div>
+      <div class="ba-panel">
+        <div class="ba-label after">After</div>
+        <img loading="lazy" decoding="async" class="ba-img" src="./pillows-and-fibers-2.webp" alt="Homepage after — clean hierarchy, working nav, consistent sections">
+      </div>
+    </div>
+    <div class="annotation note-warn">
+      <strong>Screenshot note:</strong> The before capture reflects Wix's lazy-load behavior — some images appear unrendered at capture time. The structural issues (broken hero, misaligned layout, contact form buried in the footer, disconnected blog section) are accurate and visible.
+    </div>
+    <div class="annotation note-good">
+      <strong>What changed:</strong> Hero renders correctly. "Contact Us" added to nav. Industry cards have consistent visual weight. Contact form moved to a dedicated page. Blog section removed from homepage to reduce noise.
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Requirements gathering</p>
+  <h2 class="cs-h2">Structured discovery in an unstructured environment</h2>
+  <p class="cs-p">My boss is a casual communicator — decisions happen in conversation, not in decks. Rather than waiting for a formal brief that wasn't coming, I created the structure myself: a business analysis document I had him fill out covering audience definition, minimum order quantities, company goals, brand voice, dos and don'ts, and what content should be added or removed.</p>
+  <p class="cs-p">His answers clarified things I'd been inferring. More importantly, it created a shared reference point for every decision that followed — so "make it better" had real criteria behind it. I believe in meeting stakeholders where they're comfortable, not where the textbook says they should be.</p>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Process</p>
+  <h2 class="cs-h2">Audit → align → fix → ship</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 1</p>
+        <p class="tl-title">Site audit</p>
+        <p class="tl-desc">Extracted the full sitemap. Manually clicked through every page, tracing connections and flagging issues. Documented everything in an Excel tracker by URL, issue type, and status.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 2</p>
+        <p class="tl-title">Stakeholder discovery</p>
+        <p class="tl-desc">Created and administered a BA document to surface business goals, content priorities, and brand guidelines. Held a planning conversation with leadership to align on scope and get a green light before touching anything.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 3</p>
+        <p class="tl-title">IA restructure</p>
+        <p class="tl-desc">Reorganized page hierarchy and content structure. Renamed URL endpoints to be semantically meaningful. Removed orphaned pages. Fixed scroll anchors. Consolidated broken forms into one unified, functional contact flow.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 4</p>
+        <p class="tl-title">Quote calculator — custom build</p>
+        <p class="tl-desc">Identified a recurring operational pain point: pricing inquiries required manual calculation every time. Proposed and built a wholesale quote calculator in Wix/Velo that handles standard and custom pillow insert sizes and generates a live quote list. Advocated for the feature against initial internal hesitation; primary stakeholder approved.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-content">
+        <p class="tl-step">Phase 5</p>
+        <p class="tl-title">Review and approval</p>
+        <p class="tl-desc">Returned to leadership for final review. Site is built and live in staging, pending formal sign-off before public launch.</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Deliverable — contact</p>
+  <h2 class="cs-h2">The unified contact form</h2>
+  <p class="cs-p">The original site had multiple disconnected contact forms across different pages — none of them reliably routing inquiries. The fix was consolidation: one form, one page, three inquiry types (General Inquiry, Become a Customer, Order Request) routed through a single dropdown. Direct contact info surfaced above the fold.</p>
+  <div class="single-visual">
+    <img loading="lazy" decoding="async" src="./pillows-and-fibers-3.webp" alt="Unified contact form with inquiry type dropdown and direct contact info">
+  </div>
+  <div class="annotation note-good">
+    <strong>Key decisions:</strong> Dropdown routing replaces three separate forms. Email and phone appear above the form — for B2B users who prefer to call directly, the answer is immediately visible without scrolling past the form.
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Deliverable — pricing</p>
+  <h2 class="cs-h2">The quote calculator</h2>
+  <p class="cs-p">Pricing inquiries were a constant source of manual work — staff had to calculate wholesale costs per call. The calculator handles four product types, multiple size configurations, filling variants, and quantity inputs. It builds a running quote list with line totals and an estimated order total.</p>
+  <div class="single-visual">
+    <img loading="lazy" decoding="async" src="./pillows-and-fibers-4.webp" alt="Wholesale quote calculator with chip selection, live quote list, and estimated total">
+  </div>
+  <div class="annotation note-good">
+    <strong>Key decisions:</strong> Chip-based selection keeps all options visible at once — important for buyers comparing configurations. Live quote list lets users build multi-item orders before submitting. PDF export deprioritized due to budget constraints.
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Scope decisions</p>
+  <h2 class="cs-h2">What I fixed — and what I deliberately left alone</h2>
+  <div class="decision-row">
+    <div class="dec-card">
+      <p class="dec-label in-scope">In scope</p>
+      <p class="dec-item">Contact form consolidation</p>
+      <p class="dec-item">Page hierarchy + structure</p>
+      <p class="dec-item">URL endpoint naming</p>
+      <p class="dec-item">Scroll anchor repair</p>
+      <p class="dec-item">Orphaned page removal</p>
+      <p class="dec-item">Content placement logic</p>
+      <p class="dec-item">Quote calculator build</p>
+    </div>
+    <div class="dec-card">
+      <p class="dec-label out-scope">Out of scope</p>
+      <p class="dec-item">Mobile layout (Wix Editor constraint)</p>
+      <p class="dec-item">Visual branding (intentionally unchanged)</p>
+      <p class="dec-item">Full redesign (outsourced separately)</p>
+      <p class="dec-item">PDF quote export (budget constraint)</p>
+    </div>
+  </div>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Outcomes</p>
+  <h2 class="cs-h2">A site that does what it's supposed to do</h2>
+  <div class="outcome-row">
+    <div class="outcome-stat"><span class="outcome-num">1</span><span class="outcome-label">unified contact form replacing multiple broken ones</span></div>
+    <div class="outcome-stat"><span class="outcome-num">3</span><span class="outcome-label">orphaned pages removed from the CMS</span></div>
+    <div class="outcome-stat"><span class="outcome-num">0</span><span class="outcome-label">broken scroll anchors remaining</span></div>
+    <div class="outcome-stat"><span class="outcome-num">+1</span><span class="outcome-label">quote calculator built from scratch</span></div>
+  </div>
+  <p class="cs-p">The qualitative shift matters too. The site now feels actionable — there's a clear path for a wholesale buyer to find what they need and make contact. The quote calculator has already reduced manual calculation time on inbound calls, an internal friction point I noticed and solved without being asked.</p>
+
+  <hr class="cs-rule">
+
+  <p class="cs-section-label">Reflection</p>
+  <h2 class="cs-h2">What I'd do differently</h2>
+  <div class="reflection">
+    <p>This project taught me the value of predefined process artifacts. I built the BA document and the audit tracker on the fly — they worked, but having templates ready would have accelerated the early phases and made the process more repeatable.</p>
+    <p>Working solo in an ambiguous scope is a skill in itself. You have to decide what "done" means when no one has defined it, prioritize ruthlessly when everything looks broken, and hold the line on scope when the tendency is to keep fixing things. I got better at all three over the course of this project.</p>
+    <p>Mobile remains a known gap — not from neglect, but from a deliberate platform constraint decision. Some problems are in scope, some aren't, and naming that clearly is part of doing good work.</p>
+  </div>
+
+  <div class="cs-footer">
+    <span class="cs-footer-name">Zaria Burton — Information Architecture & UX</span>
+    <span class="cs-footer-note">28 days · Solo · Wix / Velo / Excel · Ongoing</span>
+  </div>
+</div>
+</body>
+</html>
