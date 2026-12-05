@@ -110,6 +110,45 @@
         "contentMode": "url",
         "assetUrl": "https://centari2013.github.io/portfolio-pictures/photo-09.webp"
       }
+    },
+    {
+      "op": "add",
+      "path": "/Users/Zaria Burton/Pictures/Roman",
+      "entry": {
+        "_type": "portfolioEntry",
+        "kind": "file",
+        "name": "peekaboo",
+        "extension": "webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/roman-peekaboo.webp",
+        "contentMode": "url",
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-peekaboo.webp"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/Users/Zaria Burton/Pictures/Roman",
+      "entry": {
+        "_type": "portfolioEntry",
+        "kind": "file",
+        "name": "gentleman",
+        "extension": "webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/roman-gentleman.webp",
+        "contentMode": "url",
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-gentleman.webp"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/Users/Zaria Burton/Pictures/Roman",
+      "entry": {
+        "_type": "portfolioEntry",
+        "kind": "file",
+        "name": "accidental selfie",
+        "extension": "webp",
+        "content": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.webp",
+        "contentMode": "url",
+        "assetUrl": "https://centari2013.github.io/portfolio-pictures/roman-accidental-selfie.webp"
+      }
     }
   ]
 }
